@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio PWA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#2b2b2b" />
+</head>
+<body>
+  <header>
+    <img src="profile.jpg" alt="My Profile Photo" class="profile-pic" />
+    <h1>Welcome to My Portfolio</h1>
+    <p>This website is now a Progressive Web App (PWA)!</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I'm a passionate web developer who enjoys building creative and responsive web applications. This portfolio is installable and works even offline!</p>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <img src="attendance.webp" alt="Attendance System">
+          <h3>Attendance System</h3>
+          <p>A simple attendance system with database integration.</p>
+        </div>
+
+        <div class="project-card">
+          <img src="images.jpg" alt="Coffee Shop Website">
+          <h3>Coffee Shop Website</h3>
+          <p>A responsive Bootstrap-based website for a coffee shop.</p>
+        </div>
+
+        <div class="project-card">
+          <img src="travel planner.jpg" alt="Travel Planner App">
+          <h3>Travel Planner App</h3>
+          <p>An Android-friendly travel planner with budget tracking.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>📧 Email: <a href="airabeheran7@gmail.com">airabeheran7@gmail.com</a></p>
+      <p>🌐 GitHub: <a href="https://github.com/Aira-072" target="_blank">github.com/username</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 My Portfolio | Built with ❤️ using HTML, CSS, and JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Register the Service Worker -->
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker
+        .register("/service-worker.js")
+        .then(() => console.log("✅ Service Worker Registered"))
+        .catch((error) => console.log("❌ Service Worker Failed:", error));
+    }
+  </script>
+</body>
+</html>
